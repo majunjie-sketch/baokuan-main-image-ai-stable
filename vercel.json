@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" }
+  ],
+  "functions": {
+    "pages/api/mcp.ts": {
+      "maxDuration": 60
+    }
+  }
+}
